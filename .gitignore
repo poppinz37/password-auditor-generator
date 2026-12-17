@@ -1,0 +1,15 @@
+# Log files
+logs/*.log
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Editor files
+.vscode/
+.idea/
+
+# Sensitive local files
+.env
+*.secret
